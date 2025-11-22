@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.scanner-box {
+    position: relative;
+    width: 90%;
+    max-width: 400px;
+    height: 400px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 4px solid #0ff;
+}
+
+#preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#overlay {
+    position: absolute;
+    border: 2px solid #00ffff;
+    width: 80%;
+    height: 80%;
+    top: 10%;
+    left: 10%;
+    box-shadow: 0 0 15px #0ff;
+}
+#status {
+    margin-top: 15px;
+}
